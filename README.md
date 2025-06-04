@@ -53,17 +53,36 @@ ATDATA_API_KEY=your-api-key-here
 
 #### Method 1: Direct Python execution
 ```bash
-python src/server.py
+python server.py
 ```
 
 #### Method 2: Using FastMCP CLI
 ```bash
-fastmcp run src/server.py
+fastmcp run server.py
 ```
 
 #### Method 3: Install for Claude Desktop
 ```bash
-fastmcp install src/server.py
+fastmcp install server.py
+```
+
+#### Using with uv
+
+If you're using uv, you can also run the server with:
+
+```json
+{
+  "mcpServers": {
+    "atdata-email-verification-mcp-server": {
+      "command": "uv",
+      "args": ["run", "python", "server.py"],
+      "cwd": "/path/to/your/atdata-email-verification-mcp-server",
+      "env": {
+        "ATDATA_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}
 ```
 
 ### Available Tools
