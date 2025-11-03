@@ -3,6 +3,10 @@
 
 A Model Context Protocol (MCP) server that provides email verification services using AtData's SafeToSend API. This server allows you to verify email addresses to filter out invalid and high-risk ones, resulting in higher open rates, clicks, and conversions.
 
+<a href="https://glama.ai/mcp/servers/@avivshafir/atdata-email-verification-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@avivshafir/atdata-email-verification-mcp-server/badge" alt="atdata-email-verification-mcp-server MCP server" />
+</a>
+
 https://docs.atdata.com/reference/safe-to-send
 
 ## Features
